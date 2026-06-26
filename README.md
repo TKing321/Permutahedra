@@ -28,7 +28,7 @@ To run the full pipeline, you will need the following installed:
 
 **Julia Environment:**
 * Julia (v1.6 or higher recommended)
-* [`HypersurfaceRegions.jl`](https://juliaalgebra.github.io/HypersurfaceRegions.jl/) (or the relevant proprietary/custom package referenced in the scripts)
+* [`HypersurfaceRegions.jl`](https://juliaalgebra.github.io/HypersurfaceRegions.jl/)
 
 **Python / SageMath Environment:**
 * [SageMath](https://www.sagemath.org/) (Version 10.2+ recommended)
